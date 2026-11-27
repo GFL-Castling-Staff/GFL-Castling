@@ -1,4 +1,6 @@
 # GFL-Castling
+Copyright (c) 2022-2026 GFL-Castling-Staff
+
 Runnning With Rfiles 少女前线二次创作Mod
     本mod是基于少女前线的二次创作，希望所有喜欢少女前线的玩家都可以在这个mod中找到自己的快乐。
 
@@ -8,3 +10,16 @@ Runnning With Rfiles 少女前线二次创作Mod
     我们对RWR原版90%以上的HUD以及音乐音效进行了合乎少前设定的重置
     同时，在模组中，各式武器（包括皮肤）都是可以复活自带的，同时死亡也不会丢失。
 
+本作品（包括但不限于游戏模组文件、美术资源、文本、音效及文档）采用
+Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International
+（署名—非商业性使用—禁止演绎 4.0 国际，简称 CC BY-NC-ND 4.0）协议进行许可。
+
+您可以在以下条件下分享本作品：
+- 署名：您必须给出适当的署名，提供指向本许可协议的链接，并指明是否作出了修改。
+- 非商业性使用：您不得将本作品用于商业目的。
+- 禁止演绎：如果您对本作品进行重混、转换，或依据本作品进行创作，您不得分发修改后的作品。
+
+您可以通过以下链接查看协议全文：
+https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.zh-hans
+
+本作品按“原样”提供，不提供任何形式的明示或默示担保。
